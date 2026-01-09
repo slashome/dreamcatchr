@@ -1,0 +1,47 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "workspaceLayout": {
+    "appsDir": "apps",
+    "libsDir": "packages"
+  },
+  "namedInputs": {
+    "default": [
+      "{projectRoot}/**/*",
+      "sharedGlobals"
+    ],
+    "sharedGlobals": [
+      "{workspaceRoot}/package.json",
+      "{workspaceRoot}/pnpm-workspace.yaml"
+    ]
+  },
+  "targetDefaults": {
+    "build": {
+      "dependsOn": [
+        "^build"
+      ],
+      "inputs": [
+        "default"
+      ]
+    },
+    "lint": {
+      "inputs": [
+        "default"
+      ]
+    },
+    "test": {
+      "inputs": [
+        "default"
+      ]
+    },
+    "typecheck": {
+      "inputs": [
+        "default"
+      ]
+    },
+    "dev": {
+      "inputs": [
+        "default"
+      ]
+    }
+  }
+}
