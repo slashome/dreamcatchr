@@ -1,0 +1,30 @@
+{
+  "ideas": [
+    {
+      "id": "065c8f9a-6add-46ba-8747-6690b67b622b",
+      "name": "Agenda semainier 2026",
+      "category": ["papeterie", "agendas", "semainiers"],
+      "priceRange": {
+        "min": 10,
+        "max": 40
+      },
+      "size": {
+        "lengthMax": 160,
+        "heightMax": 250,
+        "depthMax": 50
+      }
+    },
+    {
+      "id": "b9ddad2c-cc89-4edf-a9f8-d2d825459dce",
+      "name": "Boules Baoding sans grelots en bois massif",
+      "category": ["bien-etre", "relaxation", "boules-baoding"],
+      "quantity": 2
+    },
+    {
+      "id": "d53bba81-75ff-4b91-9225-08cbd1eec35f",
+      "name": "Etui pour boules Baoding",
+      "category": ["bien-etre", "accessoires", "etui-boules-baoding"],
+      "parentId": "b9ddad2c-cc89-4edf-a9f8-d2d825459dce"
+    }
+  ]
+}
